@@ -206,7 +206,7 @@ dotnet test                # teruji: 2 tes lulus
 ### Menjalankan
 
 ```bash
-dotnet run --project src/Akademika.Web   # menjalankan aplikasi Blazor Server; URL dicetak saat mulai
+dotnet run --project src/Akademika.Web   # teruji: menyajikan halaman beranda di http://localhost:5293
 ```
 
 Isi `ConnectionStrings__Default` (lihat `.env.example`) untuk mengarah ke SQL Server. Menjalankan terhadap SQL Server belum diuji di sini: mesin pembuat tidak punya SQL Server, dan belum ada migrasi.

@@ -206,7 +206,7 @@ dotnet test                # tested: 2 tests pass
 ### Run
 
 ```bash
-dotnet run --project src/Akademika.Web   # starts the Blazor Server app; the URL is printed on start
+dotnet run --project src/Akademika.Web   # tested: serves the home page at http://localhost:5293
 ```
 
 Set `ConnectionStrings__Default` (see `.env.example`) to point at SQL Server. Running against SQL Server is not tested here: the build machine has none, and no migration exists yet.
