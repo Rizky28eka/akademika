@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+bin/
+obj/
+target/
+node_modules/
+dist/
+.idea/
+.vscode/
+*.user
+.vs/
+TestResults/
