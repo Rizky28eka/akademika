@@ -7,7 +7,7 @@ Berkas `.github/workflows/ci.yml` berjalan pada setiap push ke `main` dan pull r
 Berkas `.github/workflows/release.yml` berjalan bila tag `v*` didorong, atau manual lewat `workflow_dispatch` dengan input `dry_run` (bawaan `true`).
 
 - Job `detect` memeriksa berkas manifest yang ada; job build hanya jalan bila manifestnya ada. Tanpa manifest, workflow tetap hijau.
-- Job build menjalankan MSBUILD : error MSB1003: Specify a project or solution file. The current working directory does not contain a project or solution file., lalu mengunggah artefak: arsip hasil MSBUILD : error MSB1003: Specify a project or solution file. The current working directory does not contain a project or solution file. aplikasi web.
+- Job build menjalankan `dotnet test`, lalu mengunggah artefak: arsip hasil `dotnet publish` aplikasi web.
 - Job `release` hanya jalan bila `dry_run` bukan `true` dan pemicunya tag `v*`; ia membuat GitHub Release dengan `gh release create --generate-notes`.
 
 Penerapan ke server dilakukan manual oleh pemilik; workflow tidak memegang kunci SSH atau rahasia.
